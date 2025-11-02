@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "practice_1",
-    "slug": "practice_1",
+    "name": "Wallify",
+    "slug": "Wallify",
     "version": "1.0.0",
 
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/app_logo.jpeg"
     },
 
     "experiments": {
@@ -15,7 +15,7 @@
     "plugins": [],
 
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/app_logo.jpeg",
 
     "userInterfaceStyle": "light",
 
